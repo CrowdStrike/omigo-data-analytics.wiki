@@ -189,7 +189,7 @@ sepal_length	sepal_width	petal_length	petal_width	class
 
 ```
 >>> x.eq_str("class", "Iris-setosa")
->>> x.match("class", ".*setosa")
+>>> x.regex_match("class", ".*setosa")
 ```
  
 ### 7. Basic Filtering and Transformation
